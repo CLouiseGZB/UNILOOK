@@ -1,103 +1,211 @@
 <!DOCTYPE html>
 <html lang="fr">
-
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>UNILOOK - Doudoune - Army</title>
-    <link rel="stylesheet" href="PageProduit.css">
-    <STYLE>
-        A {
-            text-decoration: none;
-            color: black;
-            text-decoration: none
-        }
-    </STYLE>
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="16x16" href="../Images/logoRond.png">  
+  <title>UNILOOK — Doudoune Army</title>
+  <link rel="stylesheet" href="Style.css">
+  <link rel="stylesheet" href="PageProduit.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;1,300&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
 </head>
-<header class="flex">
-    <nav class="menu">
-        <a href="Index.html"><img src="Images/Logomarque.png" alt="Logo UNILOOK"></a>
-        <div class="MenuEcrit">
-
-            <a href="Manteaux.html">Manteaux</a> <a href="#">Accessoires</a>
-            <a href="#">Coupes</a>
-            <a href="#">Promotions</a>
-            <a href="#">Collections</a>
-        </div>
-
-        <div class="Icones">
-            <a href="#"><img src="images/maki_suitcase.png" alt="Panier"></a>
-            <a href="#"><img src="images/bi_search.png" alt="Recherche"></a>
-            <a href="#"><img src="images/bx_bxs-user.png" alt="Compte"></a>
-        </div>
-
-    </nav>
-
-</header>
-
 <body>
-    <section class="Partie1">
-        <div class="partiehaut">
-            <h1 class="DoudouneTitre">Doudoune</h1>
-            <img src="images/Doudoune0.png" alt="Doudoune0" width="400">
-        </div>
-        <div class="partiemilieux">
-            <p class="TitreREF">Doudoune</p>
-            <p>Cette doudonne grand froid courte est <br> fabriquée dans une matière déperlante. <br> Sa coupe courte et
-                son col généreux <br> conviennent à toutes les morphologies et <br> tous les temps.<br>
 
-            <p class="Espaces">Réf : N7711r <br>
-                <strong>Prix : 139,99€</strong> <br> Détail du produit : <br> Col : Col revers <br> Référence :
-                STH21U07R-Q11
-            </p>
+  <!-- ===== HEADER / NAV ===== -->
+  <header class="site-header" role="banner">
+    <div class="nav-inner">
 
-    </section>
-    <p id="Apercus">Aperçus</p>
-    <section class="Partie2">
+      <a class="nav-logo" href="index.html" aria-label="UNILOOK — Accueil">
+        <img src="Images/Logomarque.png" alt="UNILOOK">
+      </a>
 
-        <!-- <article> -->
+      <button class="nav-burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-links">
+        <i data-lucide="menu"></i>
+      </button>
 
-        <div id="Devant"><img src="images/Doudoune1.png" alt="Devant" width="250">
-            <figcaption id="Devant">Devant</figcaption>
-        </div>
+      <nav id="nav-links" class="nav-links" aria-label="Navigation principale">
+        <a href="manteaux.html" aria-current="page">Manteaux</a>
+        <a href="#">Accessoires</a>
+        <a href="#">Coupes</a>
+        <a href="#">Promotions</a>
+        <a href="#">Collections</a>
+      </nav>
 
-        <div id="DétailPoche"> <img src="images/Doudoune2.png" alt="Détail poche" width="320">
-            <figcaption id="Détail">Derrière</figcaption>
-        </div>
+      <div class="nav-icons" role="list">
+        <a href="#" role="listitem" aria-label="Mon panier">
+          <i data-lucide="shopping-bag"></i>
+        </a>
+        <a href="#" role="listitem" aria-label="Rechercher">
+          <i data-lucide="search"></i>
+        </a>
+        <a href="#" role="listitem" aria-label="Mon compte">
+          <i data-lucide="user"></i>
+        </a>
+      </div>
 
-        <div id="Dos"> <img src="images/Doudoune4.png" alt="Derrière" width="300">
-            <figcaption id="Dos">Détail poche </figcaption>
-        </div>
+    </div>
+  </header>
 
-        <!-- </article> -->
-        </span>
+  <!-- ===== MAIN ===== -->
+  <main id="contenu-principal">
 
-
-    </section>
-    <!--     
-            <article>
-        
-            </article> -->
-
-    </section>
-</body>
-
-<footer>
-    <div class="Réseaux">
-        <h2>Rejoignez-nous</h2>
-        <a href=""><img src="images/ant-design_facebook-filled.png" alt="Icone Facebook"></a>
-        <a href=""><img src="images/akar-icons_instagram-fill.png" alt="Icone Instagram"></a>
-        <a href=""><img src="images/akar-icons_twitter-fill.png" alt="Icone Twitter"></a>
-        <ul>
-            <li><a href="#">Service</a></li>
-            <li><a href="#">E-commande</a></li>
-            <li><a href="#">Entreprise</a></li>
-            <li><a href="#">Informations</a></li>
-        </ul>
+    <!-- Fil d'Ariane -->
+    <div class="breadcrumb-wrapper">
+      <nav aria-label="Fil d'Ariane">
+        <ol class="breadcrumb">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="manteaux.html">Manteaux</a></li>
+          <li aria-current="page">Doudoune</li>
+        </ol>
+      </nav>
     </div>
 
-</footer>
+    <!-- Fiche produit -->
+    <section class="fiche-produit" aria-label="Détail du produit">
 
+      <!-- Image principale -->
+      <div class="fiche-visuel">
+        <div class="visuel-principal">
+          <img
+            id="img-principale"
+            src="images/Doudoune0.png"
+            alt="Doudoune avec empiècement camouflage rose, vue de face"
+          >
+        </div>
+
+        <!-- Vignettes -->
+        <div class="vignettes" role="list" aria-label="Vues du produit">
+          <button
+            class="vignette active"
+            role="listitem"
+            aria-label="Vue de face"
+            data-src="images/Doudoune1.png"
+            data-alt="Doudoune — vue de face"
+          >
+            <img src="images/Doudoune1.png" alt="">
+          </button>
+          <button
+            class="vignette"
+            role="listitem"
+            aria-label="Vue de derrière"
+            data-src="images/Doudoune0.png"
+            data-alt="Doudoune — vue de derrière"
+          >
+            <img src="images/Doudoune0.png" alt="">
+          </button>
+          <button
+            class="vignette"
+            role="listitem"
+            aria-label="Détail poche"
+            data-src="images/Doudoune2.png"
+            data-alt="Doudoune — détail poche"
+          >
+            <img src="images/Doudoune2.png" alt="">
+          </button>
+          <button
+            class="vignette"
+            role="listitem"
+            aria-label="Détail empiècement"
+            data-src="images/Doudoune4.png"
+            data-alt="Doudoune — détail empiècement"
+          >
+            <img src="images/Doudoune4.png" alt="">
+          </button>
+        </div>
+      </div>
+
+      <!-- Infos produit -->
+      <div class="fiche-infos">
+        <h1 class="produit-titre">Doudoune</h1>
+
+        <p class="produit-prix" aria-label="Prix : 139 euros 99">139,99&nbsp;€</p>
+
+        <p class="produit-description">
+          Cette doudoune grand froid courte est fabriquée dans une matière déperlante.
+          Sa coupe courte et son col généreux conviennent à toutes les morphologies
+          et tous les temps.
+        </p>
+
+        <!-- Tailles -->
+        <fieldset class="tailles-groupe">
+          <legend class="tailles-legend">Taille</legend>
+          <div class="tailles-options" role="radiogroup">
+            <label class="taille-label">
+              <input type="radio" name="taille" value="XS"> XS
+            </label>
+            <label class="taille-label">
+              <input type="radio" name="taille" value="S"> S
+            </label>
+            <label class="taille-label">
+              <input type="radio" name="taille" value="M" checked> M
+            </label>
+            <label class="taille-label">
+              <input type="radio" name="taille" value="L"> L
+            </label>
+            <label class="taille-label">
+              <input type="radio" name="taille" value="XL"> XL
+            </label>
+          </div>
+        </fieldset>
+
+        <!-- CTA -->
+        <button class="btn-panier" type="button">
+          Ajouter au panier
+        </button>
+
+        <!-- Détails -->
+        <dl class="produit-details">
+          <div class="detail-ligne">
+            <dt>Référence</dt>
+            <dd>N7711r — STH21U07R-Q11</dd>
+          </div>
+          <div class="detail-ligne">
+            <dt>Col</dt>
+            <dd>Col revers</dd>
+          </div>
+        </dl>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+
+      <div class="footer-social">
+        <h2>Rejoignez-nous</h2>
+        <div class="social-icons" role="list">
+          <a href="#" role="listitem" aria-label="Facebook UNILOOK">
+            <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+          <a href="#" role="listitem" aria-label="Instagram UNILOOK">
+            <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+          <a href="#" role="listitem" aria-label="X (Twitter) UNILOOK">
+            <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <nav class="footer-nav" aria-label="Liens de pied de page">
+        <ul class="footer-nav-group">
+          <li><a href="#">Service</a></li>
+          <li><a href="#">E-commande</a></li>
+          <li><a href="#">Entreprise</a></li>
+          <li><a href="#">Informations</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </footer>
+
+  <script src="Script.js" defer></script>
+
+</body>
 </html>

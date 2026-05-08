@@ -1,153 +1,98 @@
-*{
-    margin: 20;
-    padding: 20;
+/* ============================================================
+   UNILOOK — PageProduit.css (spécifique à la fiche produit)
+   ============================================================ */
 
+/* --- Fiche produit --- */
+.fiche-produit {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  max-width: var(--max-width);
+  margin: 2rem auto 4rem;
+  padding: 0 2rem;
+  align-items: start;
 }
 
-/* HEADER */
-
-.Logomarque{
-   margin-left: 42px;
-   padding-top: 42px;
+/* --- Visuel & galerie --- */
+.fiche-visuel { display: flex; flex-direction: column; gap: 1rem; position: sticky; top: 6rem; }
+.visuel-principal {
+  background: var(--gris-clair);
+  border-radius: var(--radius);
+  overflow: hidden;
+  aspect-ratio: 3 / 4;
 }
- .MenuEcrit{
-     display: flex;
-     justify-content: space-evenly;
-     position: absolute;
-     font-weight: lighter;
-     font-family: 'Open Sans', sans-serif;
-     position: absolute;
-     width: 536px;
-     height: 25px;
-     left: 440px;
-     top: 42px;
-     color: #000000;
- }   
-
-.Icones{
-    display: flex;
-    justify-content:space-evenly;
-    margin-right: 139px; 
-    position: absolute;
-    width: 134px;
-    height: 27px;
-    left: 1178px;
-    top: 42px;
+.visuel-principal img {
+  width: 100%; height: 100%;
+  object-fit: cover; object-position: top center;
+  transition: transform 0.4s ease;
 }
-/* BODY */
-
-section{
-    display: flex;
-    justify-content: space-between;
-    margin-left: 92px;
-    margin-right: 1050;
-    gap: 200px;
+.vignettes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.5rem; }
+.vignette {
+  background: var(--gris-clair);
+  border: 2px solid transparent;
+  border-radius: var(--radius);
+  overflow: hidden; cursor: pointer;
+  aspect-ratio: 1; padding: 0;
+  transition: border-color var(--transition);
 }
+.vignette img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.vignette:hover { border-color: var(--gris-moyen); }
+.vignette.active { border-color: var(--rouge); }
+.vignette:focus-visible { outline: 2px solid var(--rouge); outline-offset: 2px; }
 
-.TitreREF{
-font-family: sans-serif;
-font-style: normal;
-font-weight: bold;
-font-size: 36px;
-line-height: 49px;
-padding-top: 275px;
+/* --- Infos produit --- */
+.fiche-infos { display: flex; flex-direction: column; gap: 1.5rem; padding-top: 1rem; }
+.produit-titre {
+  font-family: var(--font-titre);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700; color: var(--rouge); line-height: 1.1;
 }
-.partiehaut{
-    display: flex;
-    flex-direction: column;
-    margin-right: 100px;
-   
+.produit-prix { font-size: 1.75rem; font-weight: 700; color: var(--noir); }
+.produit-description { font-size: 1rem; color: var(--gris-fonce); line-height: 1.8; }
+
+/* --- Tailles --- */
+.tailles-groupe { border: none; padding: 0; }
+.tailles-legend {
+  font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.1em;
+  color: var(--gris-moyen); margin-bottom: 0.75rem; font-weight: 600; display: block;
 }
-
-.partiemilieux{
-    display: flex ;
-    flex-direction: column;
-    margin-right: 100px;
-    padding-top: 10px;
-    line-height: 3em;
+.tailles-options { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.taille-label {
+  display: flex; align-items: center; justify-content: center;
+  width: 48px; height: 48px;
+  border: 1px solid #d0d0d0; border-radius: var(--radius);
+  font-size: 0.875rem; font-weight: 600;
+  cursor: pointer; transition: all var(--transition); user-select: none;
 }
+.taille-label input[type="radio"] { position: absolute; opacity: 0; width: 0; height: 0; }
+.taille-label:hover { border-color: var(--noir); }
+.taille-label:has(input:checked) { background: var(--noir); color: var(--blanc); border-color: var(--noir); }
 
-.TitreREF{
-    line-height: 1em;
+/* --- Bouton panier --- */
+.btn-panier {
+  background: var(--rouge); color: var(--blanc); border: none;
+  padding: 1rem 2rem; font-family: var(--font-corps);
+  font-size: 1rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase;
+  border-radius: var(--radius); cursor: pointer; transition: background var(--transition); width: 100%;
 }
-figcaption{
-    font-family: Sans-serif;
-font-style: normal;
-font-weight: normal;
-font-size: 25px;
-line-height: 34px;
-text-align: center;
+.btn-panier:hover,
+.btn-panier:focus-visible { background: var(--rouge-hover); }
+.btn-panier:focus-visible { outline: 2px solid var(--rouge); outline-offset: 3px; }
+
+/* --- Détails techniques --- */
+.produit-details {
+  border-top: 1px solid #e8e8e8; padding-top: 1.25rem;
+  display: flex; flex-direction: column; gap: 0.6rem;
 }
-
-.DoudouneTitre{
-font-family: sans-serif;
-font-style: normal;
-font-weight: bold;
-font-size: 48px;
-line-height: 65px;
-margin-top: 291px;
-color: #B41919;
-
+.detail-ligne { display: flex; gap: 1rem; }
+.detail-ligne dt {
+  font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em;
+  color: var(--gris-moyen); font-weight: 600; min-width: 90px;
 }
+.detail-ligne dd { font-size: 0.9rem; color: var(--gris-fonce); }
 
-img:hover{
-    -ms-transform: scale(2); /* IE 9 /
-    -webkit-transform: scale(2); / Safari 3-8 */
-    transform: scale(2);
-    }
-
-.Partie1{
-    display: flex;
-    justify-content: center;
-    /* position: absolute;
-width: 313px;
-height: 425px;
-left: 92px;
-top: 291px;
-
-background: url(image.png);
-border: 1px solid #000000;
-box-sizing: border-box; */
-}
-
-
-.Espaces{
-    line-height: 2em;
-}
-
-#Apercus{
-margin-left: 100px;
-font-size: 30px;
-margin-top: 300px;
-font-family: sans-serif;
-}
-
-p{
-        font-family: sans-serif;
-        font-style: normal;
-        font-weight: normal;
-        font-size: 26px;
-        line-height: 35px;
-        color: #000000;
-    }
-
-
-
-    /* FOOTER */
-
-
-ul{
-    list-style-type: none; 
-    display: flex;
-    justify-content: right; 
-    flex-direction:column; 
-    margin-left: 1182px;
-    font-size: 24px;
-    font-family: sans-serif;
-    font-style: normal;
-}
-
-.Réseaux{
-    margin-left: 100px;
-    margin-top: 100px;
+/* --- Responsive --- */
+@media (max-width: 900px) {
+  .fiche-produit { grid-template-columns: 1fr; gap: 2rem; }
+  .fiche-visuel { position: static; }
 }
